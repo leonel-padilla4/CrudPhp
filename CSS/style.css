@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+}
+
+.main-wrapper {
+    padding: 28px 16px;
+}
+
+.card-form {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+    padding: 24px 20px;
+}
+
+.card-form h5 {
+    font-weight: 700;
+    color: #343a40;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+/* inputs */
+.form-control {
+    border-radius: 5px;
+    border: 1.5px solid #ced4da;
+    transition: border-color 0.2s;
+}
+
+.form-control:focus {
+    border-color: #cf0d78;
+    box-shadow: 0 0 0 3px rgba(207,13,120,0.12);
+}
+
+.form-control.input-error {
+    border-color: #dc3545;
+}
+
+.form-control.input-ok {
+    border-color: #198754;
+}
+
+/* mensajes ded errores */
+.error-msg {
+    color: #dc3545;
+    font-size: 0.81rem;
+    margin-top: 3px;
+    display: none;
+}
+
+.error-msg.visible {
+    display: block;
+}
+
+/*  boton de guardar */
+#btn-guardar {
+    width: 100%;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+.card-tabla {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+    padding: 24px 20px;
+}
+
+.card-tabla h5 {
+    font-weight: 700;
+    color: #343a40;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+/* tabla */
+.table thead {
+    background-color: #343a40;
+    color: #fff;
+}
+
+.table thead th {
+    font-weight: 600;
+    padding: 12px;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.table td {
+    vertical-align: middle;
+    padding: 10px 12px;
+}
+
+/* botones de acciones */
+.btn-accion {
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 0.85rem;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 3px;
+}
+
+.alert {
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+/* tarjeta de editar */
+.card-editar {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+    padding: 24px 20px;
+    max-width: 500px;
+    margin: 40px auto;
+}
+
+.card-editar h5 {
+    font-weight: 700;
+    color: #343a40;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e9ecef;
+}
